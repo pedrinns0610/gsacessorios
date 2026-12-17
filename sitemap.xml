@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://gsaccessorios.com.br/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://gsaccessorios.com.br/assets/img/galeria/fachada-gs-celulares-tupi-bh.webp</image:loc>
+      <image:title>Fachada da loja GS Celulares &amp; Acessórios no bairro Tupi, Belo Horizonte</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gsaccessorios.com.br/assets/img/galeria/celular-tela-trincada-antes-do-reparo.webp</image:loc>
+      <image:title>Celular com tela trincada antes da troca de tela</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gsaccessorios.com.br/assets/img/galeria/iphone-pro-entregue-gs-assistencia.webp</image:loc>
+      <image:title>iPhone Pro entregue pela GS Assistência Técnica</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gsaccessorios.com.br/assets/img/galeria/troca-tampa-traseira-iphone-pro.webp</image:loc>
+      <image:title>Troca de tampa traseira de iPhone Pro</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gsaccessorios.com.br/assets/img/galeria/tela-celular-com-listras-defeito.webp</image:loc>
+      <image:title>Tela de celular com listras, defeito de display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gsaccessorios.com.br/assets/img/galeria/troca-de-vidro-tela-smartphone.webp</image:loc>
+      <image:title>Troca de vidro da tela de smartphone</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://gsaccessorios.com.br/assets/img/galeria/iphone-pro-azul-pronto-bancada.webp</image:loc>
+      <image:title>iPhone Pro azul pronto na bancada</image:title>
+    </image:image>
+  </url>
+</urlset>

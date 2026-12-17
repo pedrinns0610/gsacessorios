@@ -1,0 +1,39 @@
+# GS Celulares & Acessórios — https://gsaccessorios.com.br
+# Buscadores e assistentes de IA são bem-vindos.
+
+User-agent: *
+Allow: /
+
+# Buscas com IA (citam o site nas respostas)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Treinamento de modelos de IA
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://gsaccessorios.com.br/sitemap.xml
