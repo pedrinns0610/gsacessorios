@@ -28,7 +28,7 @@ O arquivo `CNAME` (sem extensão) contém `gsaccessorios.com.br`: é ele que diz
 
 ## 2. Publicar no GitHub (PC → GitHub)
 
-1. Crie um repositório no GitHub (ex.: `gs-celulares-site`).
+1. Crie um repositório no GitHub (`pedrinns0610/gsacessorios`).
 2. Envie **o conteúdo desta pasta** para a raiz do repositório (GitHub Desktop, VS Code ou `git push`).
 3. No repositório: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `/ (root)`** → Save.
 4. Em **Settings → Pages → Custom domain**, confirme `gsaccessorios.com.br` (o GitHub lê do arquivo `CNAME`) e salve.
@@ -42,7 +42,7 @@ Em **Cloudflare → seu domínio → DNS → Records**:
 
 | Tipo  | Nome  | Conteúdo                     | Proxy |
 |-------|-------|------------------------------|-------|
-| CNAME | `www` | `SEU-USUARIO.github.io` (troque pelo seu usuário do GitHub) | Somente DNS (nuvem cinza) |
+| CNAME | `www` | `pedrinns0610.github.io` | Somente DNS (nuvem cinza) |
 | A     | `@`   | `185.199.108.153`            | Somente DNS |
 | A     | `@`   | `185.199.109.153`            | Somente DNS |
 | A     | `@`   | `185.199.110.153`            | Somente DNS |

@@ -134,8 +134,13 @@ address{font-style:normal}
 .cabeca-centro{text-align:center;display:flex;flex-direction:column;align-items:center;margin-bottom:clamp(36px,5vw,56px)}
 
 /* ---------- Serviços: quadro pintado ---------- */
-.servicos{display:grid;grid-template-columns:1.25fr .75fr;grid-template-areas:"cabeca fotos" "quadro fotos";column-gap:clamp(28px,5vw,72px);row-gap:36px}
+.servicos{display:grid;grid-template-columns:1.25fr .75fr;grid-template-areas:"cabeca fotos" "destaque fotos" "quadro fotos";column-gap:clamp(28px,5vw,72px);row-gap:36px}
 .servicos__cabeca{grid-area:cabeca}
+.destaque{grid-area:destaque;display:grid;grid-template-columns:auto 1fr;align-items:start;gap:16px 22px;margin-bottom:-14px;padding:24px clamp(20px,2.6vw,32px);border-radius:var(--raio);background:var(--tinta);color:var(--tinta-texto);box-shadow:var(--sombra)}
+.destaque__ic{width:44px;height:44px;color:var(--parede);stroke-width:1.8}
+.destaque__texto h3{font-family:var(--display);font-weight:400;font-size:clamp(1.4rem,2.2vw,1.85rem);line-height:1.05;text-transform:uppercase;color:var(--parede)}
+.destaque__texto p{margin-top:8px;color:#33402a;font-weight:500;max-width:52ch}
+.destaque .botao{grid-column:2;justify-self:start}
 .quadro{grid-area:quadro;background:var(--parede);color:var(--claro);border-radius:var(--raio);padding:clamp(10px,1.6vw,18px) clamp(18px,2.6vw,32px);box-shadow:inset 0 0 0 4px var(--parede),inset 0 0 0 6px rgba(255,234,5,.85),var(--sombra);counter-reset:item}
 .quadro__item{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;padding:18px 4px;border-bottom:1px dashed rgba(255,255,255,.2)}
 .quadro__item:last-child{border-bottom:0}
@@ -292,7 +297,7 @@ body.travado{overflow:hidden}
   .menu.aberto{visibility:visible;opacity:1;translate:0 0;transition:opacity .25s,translate .3s var(--ease)}
   .menu a{font-size:1.35rem;padding:14px 0;border-bottom:1px dashed rgba(255,255,255,.18);color:#fff}
   .galeria{grid-template-columns:repeat(2,1fr);grid-auto-rows:clamp(160px,40vw,280px)}
-  .servicos{grid-template-columns:1fr;grid-template-areas:"cabeca" "quadro" "fotos"}
+  .servicos{grid-template-columns:1fr;grid-template-areas:"cabeca" "destaque" "quadro" "fotos"}
   .servicos__fotos{grid-template-columns:1fr 1fr;align-items:start}
   .moldura--b{margin:28px 0 0}
   .loja{grid-template-columns:1fr}
@@ -317,6 +322,7 @@ body.travado{overflow:hidden}
   .galeria{gap:10px}
   .acoes .botao{width:100%}
   .quadro__item{grid-template-columns:auto 1fr;gap:6px 14px}
+  .destaque .botao{grid-column:1/-1;width:100%}
   .quadro__link{grid-column:2;justify-self:start;margin-top:4px}
   .quadro__texto h3{font-size:1.35rem}
   .prateleiras li{grid-template-columns:auto 1fr;gap:4px 14px}
